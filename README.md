@@ -1,13 +1,15 @@
 # University Course Management System
 
-A React and Vite frontend for supervisor login and course management. The app supports authentication, course search, and full CRUD operations against a backend API.
+A frontend web application built with React and Vite for managing university courses. The system allows a supervisor to log in, view courses, search courses, and perform course management tasks through a clean dashboard interface.
 
 ## Features
 
-- Supervisor login with stored session state
-- View, search, create, update, and delete courses
-- Form validation and loading/error feedback
-- Responsive dashboard layout
+- Supervisor login page
+- Course search and listing
+- Create, update, and delete course records
+- Course details view
+- Form validation and error handling
+- Responsive user interface
 
 ## Tech Stack
 
@@ -19,19 +21,19 @@ A React and Vite frontend for supervisor login and course management. The app su
 
 ## Getting Started
 
-1. Install dependencies:
+1. Install dependencies
 
 ```bash
 npm install
 ```
 
-2. Start the development server:
+2. Start the development server
 
 ```bash
 npm run dev
 ```
 
-3. Build for production:
+3. Build the project
 
 ```bash
 npm run build
@@ -39,36 +41,41 @@ npm run build
 
 The app runs on `http://localhost:3000` by default.
 
-## Project Structure
+## Test Login
 
-```text
-universitycoursemanagement/
-├── index.html
-├── src/
-│   ├── components/
-│   ├── context/
-│   ├── pages/
-│   ├── services/
-│   ├── styles/
-│   ├── App.jsx
-│   └── main.jsx
-├── package.json
-├── vite.config.js
-└── README.md
-```
+Use the following credentials in the login form:
+
+- Email: `admin@example.com`
+- Password: `adminpassword123`
 
 ## API Configuration
 
-Update the base URL in `src/services/api.js` if your backend runs on a different address:
+If you are using your own backend, update the API URL in `src/services/api.js`.
 
 ```js
 const API_BASE_URL = 'http://localhost:3001/api'
 ```
 
-## Test Credentials
+If no backend is available, the project can still work with the built-in demo fallback in the frontend.
 
-- Email: `admin@example.com`
-- Password: `adminpassword123`
+## Project Structure
+
+```text
+universitycoursemanagement/
+|-- index.html
+|-- package.json
+|-- package-lock.json
+|-- vite.config.js
+|-- README.md
+`-- src/
+    |-- App.jsx
+    |-- main.jsx
+    |-- components/
+    |-- context/
+    |-- pages/
+    |-- services/
+    `-- styles/
+```
 
 ## Required API Endpoints
 
@@ -82,4 +89,4 @@ const API_BASE_URL = 'http://localhost:3001/api'
 ## Notes
 
 - `node_modules/` and `dist/` are generated folders and should not be submitted.
-- The project is intended for educational use.
+- This project is intended for educational use.
